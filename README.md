@@ -1,6 +1,6 @@
 - Hi, I’m @LilKoke
 - I'm a PhD student at the University of Tokyo, majoring Aeronautics and Astronautics.
-- I'm also a founder / CSO of SynTopic Inc.
+- I'm also a founder / R&D Lead of SynTopic Inc.
 - How to reach me: email: koki.hirano@syntopic.io
 <!---
 LilKoke/LilKoke is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
